@@ -1,0 +1,31 @@
+policy_version: "1.0"
+prohibited_patterns:
+  - id: process_instruction
+    regex: "(?i)\\b(system message|developer message|user message|chain of thought)\\b|系统消息|开发者消息|用户消息|指令片段|思维链"
+  - id: tool_provenance
+    regex: "(?i)\\b(chatgpt|claude|codex|openai|anthropic|gemini)\\b"
+  - id: process_disclaimer
+    regex: "(?i)\\b(i cannot|as an ai)\\b|(?:\\b(?:this|the)\\s+(?:thesis|chapter|paper|dissertation|report|document)\\b)\\s+(?:was|were|is|are|has been|have been)\\s+(?:automatically\\s+)?(?:generated|written|created)\\s+by\\b|(?:本文|本章|本论文|论文)(?:内容)?\\s*由\\s*(?:ai|人工智能|模型|工具|助手|服务).{0,24}(?:自动)?(?:生成|撰写)|我无法|作为.{0,24}(?:ai|人工智能|语言)助手"
+  - id: writing_assistance
+    regex: "(?i)(?:本文|本章|本论文|论文)(?:内容)?\\s*使用\\s*(?:ai|人工智能|大语言模型|生成模型|大模型|模型|工具|助手|服务).{0,24}(?:(?:自动|辅助)?撰写)"
+  - id: chat_transcript
+    regex: "(?im)^\\s*(?:user|assistant|human|用户|助手)\\s*[:：][^\\n]*\\n\\s*(?:user|assistant|human|用户|助手)\\s*[:：]"
+project_research_contexts: []
+academic_exceptions: []
+scan_extensions:
+  - .tex
+  - .bib
+  - .md
+  - .txt
+  - .svg
+  - .xml
+  - .yaml
+  - .yml
+  - .json
+  - .pdf
+blocked_directories:
+  - .thesis-work
+  - .thesis-backups
+  - .git
+  - node_modules
+  - __pycache__

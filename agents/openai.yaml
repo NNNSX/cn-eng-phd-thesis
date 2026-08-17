@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文工科博士论文"
+  short_description: "面向通信计算机与智能方向的中文博士论文安全全流程助手"
+  default_prompt: "Use $cn-eng-phd-thesis to assess my LaTeX thesis project and plan the safest next step."

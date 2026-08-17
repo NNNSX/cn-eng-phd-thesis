@@ -1,0 +1,14 @@
+manifest_version: "1.0"
+thesis_root: "/absolute/path/to/thesis-root"
+include:
+  - main.tex
+  - chapters
+  - figures
+  - references.bib
+  - thesis.pdf
+exclude:
+  - "*.aux"
+  - "*.log"
+  - "*.synctex.gz"
+  - "*.fls"
+  - "*.fdb_latexmk"

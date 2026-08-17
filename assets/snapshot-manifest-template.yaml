@@ -1,0 +1,15 @@
+snapshot_version: "1.0"
+snapshot_id: "YYYYMMDD-HHMMSS-label"
+parent_snapshot: null
+created_at: "YYYY-MM-DDTHH:MM:SSZ"
+project_root: "/absolute/path/to/thesis-root"
+build_status: "not_run"
+summary: "Describe the checkpoint."
+git_commit: null
+include_large_files: false
+files:
+  - path: "main.tex"
+    sha256: "content-sha256"
+    size_bytes: 0
+    file_type: "tex"
+excluded: []

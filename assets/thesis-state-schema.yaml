@@ -1,0 +1,71 @@
+schema_version: "1.0"
+enums:
+  project_stage:
+    - planning
+    - drafting
+    - revision
+    - pre_submission
+    - submitted
+  source_maturity:
+    - published
+    - accepted
+    - submitted
+    - preprint
+    - complete
+    - preliminary
+    - unverified
+  reuse_status:
+    - usable
+    - rewrite_required
+    - citation_only
+    - pending
+    - prohibited
+  claim_evidence_strength:
+    - theory_verified
+    - experiment_verified
+    - literature_supported
+    - preliminary
+    - unverified
+  claim_conflict_status:
+    - clear
+    - pending_resolution
+    - blocked
+  visual_verification_status:
+    - verified
+    - unverified
+    - blocked
+  review_severity:
+    - blocking
+    - important
+    - suggested
+    - optional
+required:
+  project:
+    - project_id
+    - thesis_root
+    - work_root
+    - backup_root
+    - main_tex
+    - stage
+  source:
+    - source_id
+    - version_id
+    - maturity
+    - reuse_status
+  claim:
+    - claim_id
+    - active_source_version
+    - evidence_strength
+    - conflict_status
+  experiment:
+    - experiment_id
+    - source_version
+  figure:
+    - figure_id
+    - claim_id
+    - source_version
+    - visual_verification_status
+  review_item:
+    - review_id
+    - severity
+    - decision

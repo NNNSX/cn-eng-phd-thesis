@@ -1,0 +1,13 @@
+schema_version: "1.0"
+project:
+  project_id: "replace-with-project-id"
+  thesis_root: "/absolute/path/to/thesis-root"
+  work_root: "/absolute/path/to/thesis-work"
+  backup_root: "/absolute/path/to/thesis-backups"
+  main_tex: "main.tex"
+  stage: "planning"
+sources: []
+claims: []
+experiments: []
+figures: []
+review_items: []

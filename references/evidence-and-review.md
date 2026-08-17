@@ -14,6 +14,16 @@ Use these evidence strengths:
 
 Do not use a claim with `pending_resolution` or `unverified` as a thesis conclusion.
 
+## Evidence Intake and Promotion
+
+Use a source evidence card for material that may support a thesis claim and an experiment decision report for an experiment that may upgrade one. Keep the cards in `<thesis-name>.thesis-work/sources/` and reports in `<thesis-name>.thesis-work/experiments/`; their `source_id:version_id`, `experiment_id`, and `claim_id` must match the state ledger.
+
+- A candidate conclusion with incomplete source identity, conditions, results, citation support, reproducibility information, or conflict resolution must be entered as `preliminary`. It may guide early drafting, but it cannot become an innovation point, core conclusion, delivery-ready claim, or a stronger defense answer.
+- Promote a claim only when its supporting source or experiment records the available evidence, allowed wording, limitations, conflicts, and the conditions that would falsify or weaken it. Citation-dependent claims also require the metadata and claim-support checks in `citation-integrity.md`.
+- For experimental claims, report the comparison unit, relevant complete results, baseline comparability, missing or failed runs, and appropriate uncertainty evidence. Do not infer a strong result from a best value or isolated p value. When formal significance testing does not apply, state why and narrow the conclusion to the available verification.
+- Missing repeated runs or seeds, analysis unit, baseline comparability, raw metric, or uncertainty evidence is a blocker for an `experiment_verified` promotion unless the report documents why the item is not applicable and what narrower evidence remains.
+- Run `validate_thesis_state.py --strict` at the existing core-conclusion and delivery gates. Its rejection of `preliminary`, `unverified`, or conflicting claims is the required control; do not override it with prose.
+
 ## Innovation Points
 
 Treat the innovation summary in the claim ledger as the factual source for thesis-level innovation points. An innovation point must map to at least one core claim with `theory_verified` or `experiment_verified` evidence and `clear` conflict status.
@@ -50,3 +60,5 @@ Never label an evidence failure as resolved solely because prose became more cau
 ## Simulated Review Output
 
 Begin every advisor, peer, or blind-review style report with the simulation disclaimer required by `SKILL.md`. Include strengths before issues and do not represent simulated feedback as an external decision.
+
+For peer and language review, include citation-integrity findings: unresolved metadata, unsupported citation uses, and their effect on dependent claims. For defense review, use the defense evidence matrix to test whether a likely question has a traceable claim, evidence location, boundary, and honest preparation state.

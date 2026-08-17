@@ -27,7 +27,7 @@ Do not initialize automatically. After confirmation, create sibling directories:
 
 Keep work and backup directories out of LaTeX includes, submission archives, cloud-sync folders, and shared temporary locations.
 
-Store `thesis-state.yaml`, the claim ledger, the term glossary, simulated review reports, and other internal records under `<thesis-name>.thesis-work/`. Do not place them in the thesis source tree or delivery package.
+Store `thesis-state.yaml`, the claim ledger, the term glossary, simulated review reports, and other internal records under `<thesis-name>.thesis-work/`. Use `sources/` for source evidence cards, `experiments/` for experiment decision reports, and `defense/` for defense evidence matrices. Do not place them in the thesis source tree or delivery package.
 
 If, and only if, the user confirms that language generation or dialogue is a core research subject, copy the hygiene policy into the work directory and declare `language_generation_or_dialogue`. Do not infer this context from a title, a cited model, or an isolated chapter. Keep the declaration empty for every other project.
 
@@ -41,7 +41,9 @@ For every candidate paper, result, figure, or code artifact, record:
 - Reuse status: usable, rewrite required, citation only, pending, or prohibited.
 - Claims supported, evidence strength, limitations, and conflicts.
 
-When versions conflict, mark the claim `pending_resolution`. Do not choose the most favorable value.
+Create a source evidence card before promoting material into a thesis claim; record `source_id:version_id`, candidate `claim_id`, allowed wording, citation-integrity status, and falsification or weakening conditions. For an experiment that supports a claim, create an experiment decision report with its `experiment_id`, related `claim_id`, and `source_version`. Keep detailed evidence in these work-directory records and use their identifiers or paths in the ledger rather than duplicating facts.
+
+When a citation is needed, follow `citation-integrity.md`; unresolved items remain visible as `manual_pending` or `blocked`. When versions conflict, mark the claim `pending_resolution`. Do not choose the most favorable value. Register incomplete candidate evidence as `preliminary` in `thesis-state.yaml`.
 
 ## Thesis Architecture
 
@@ -52,6 +54,10 @@ Build a single research line before drafting chapters:
 3. Identify dependencies between papers instead of listing papers chronologically.
 4. Mark gaps as blocking, explainable boundary, appendix candidate, or optional enhancement.
 5. Distinguish the degree contribution from individual paper contributions.
+
+## Defense Preparation
+
+After the innovation summary and its claim traces are available, create a defense evidence matrix in `<thesis-name>.thesis-work/defense/`. Map each anticipated question through `I-xxx` to existing `claim_id`, `experiment_id`, and a thesis location. Preserve the claim's allowed wording, evidence conditions, and falsification boundary; a matrix entry needing stronger evidence remains a preparation gap, not a stronger answer.
 
 ## Controlled Change
 

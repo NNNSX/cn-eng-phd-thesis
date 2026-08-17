@@ -15,9 +15,9 @@ Build a defensible thesis from traceable evidence. Preserve the user's template,
 4. Default to read-only. Obtain one confirmation for each continuous work scope: target and protected files, allowed writes, checkpoints, compilation, and packaging. Request a new confirmation when the scope expands.
 5. Keep the thesis root, work directory, backup directory, and delivery package separate. Never place internal analysis, instructions, or process logs in the thesis source tree.
 6. Read the relevant reference before substantive work:
-   - Architecture or ingestion: `references/workflow.md`, `references/evidence-and-review.md`, `assets/thesis-state-template.yaml`, and `assets/claim-ledger-template.md`.
+   - Architecture or ingestion: `references/workflow.md`, `references/evidence-and-review.md`, `references/citation-integrity.md`, `assets/thesis-state-template.yaml`, `assets/claim-ledger-template.md`, and the source or experiment template when applicable.
    - Drafting or revising: `references/writing-style-and-templates.md` and the working term glossary when present; also read `references/evidence-and-review.md` when a core claim changes.
-   - Simulated review: `references/evidence-and-review.md` and `assets/review-report-template.md`.
+   - Simulated review or defense preparation: `references/evidence-and-review.md`, `references/citation-integrity.md`, `assets/review-report-template.md`, and the defense evidence matrix when applicable.
    - Figures or tables: `references/visual-argument-review.md`.
    - Compiling or packaging: `references/latex-delivery.md`, `references/output-hygiene.md`, and `assets/delivery-manifest-template.yaml`.
    - Checkpoint or restore: `references/workflow.md` and `assets/snapshot-manifest-template.yaml`.

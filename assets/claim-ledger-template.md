@@ -1,8 +1,8 @@
 # 论点证据账本
 
-| 论点标识 | 对应章节 | 允许表述 | 活动来源版本 | 证据强度 | 冲突状态 | 论点处置 |
-| --- | --- | --- | --- | --- | --- | --- |
-| C-001 | 第 1 章 | 使用有证据边界的表述。 | S-001:v1 | experiment_verified | clear | retain |
+| 论点标识 | 对应章节 | 允许表述 | 活动来源版本 | 来源证据卡位置 | 实验决策报告位置 | 证据强度 | 冲突状态 | 论点处置 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| C-001 | 第 1 章 | 使用有证据边界的表述。 | S-001:v1 | `<thesis-name>.thesis-work/sources/S-001-v1.md` | `<thesis-name>.thesis-work/experiments/E-001.md` | experiment_verified | clear | retain |
 
 ## 创新点汇总表
 
